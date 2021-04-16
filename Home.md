@@ -1,1 +1,1 @@
-Welcome to the aggie wiki!
+Welcome to the aggie gallery!
