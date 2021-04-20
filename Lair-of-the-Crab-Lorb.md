@@ -1,4 +1,4 @@
-Welcome to the aggie gallery!
+Welcome to Crab Lorb's aggie.io gallery!
 <br/>Sift through the pages to find all our abominations thus far!
 
 ***
