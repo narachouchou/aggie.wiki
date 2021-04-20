@@ -1,9 +1,9 @@
-Welcome to Crab Lorb's aggie.io gallery!
-<br/>Sift through the pages to find all our abominations thus far!
+# Welcome to Crab Lorb's aggie.io gallery!
+Sift through the pages to find all our abominations thus far!
 
 ***
 
-<br/>![Praise_the_Crab_Lorb](https://cdn.discordapp.com/attachments/762732180081999955/784258076852879390/unknown.png)
+![Praise_the_Crab_Lorb](https://cdn.discordapp.com/attachments/762732180081999955/784258076852879390/unknown.png)
 
 ***
 
