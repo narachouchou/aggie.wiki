@@ -29,7 +29,7 @@ None could stand before the currents but the Crab Lorb. Despair spread before hi
 
 ***
 And in his terrible rancor between oceans and through time, the trench Crawler found the lobster who shall not be named, but in his heresy was loyal to his evil claws. The lobster adorned the Crab Lorb in a mighty shell, wrought in the forges of Gakkel Ridge, impenetrable and unyielding. With claw and shell of mollusk shell strength, the Crab Lorb set to banishing all that were left unbroken by his savagery to the void.
-<br>/_-The Crab Lorb’s Testament VI_
+<br/>_-The Crab Lorb’s Testament VI_
 
 ***
 
